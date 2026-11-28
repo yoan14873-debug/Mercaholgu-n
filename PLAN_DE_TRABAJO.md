@@ -90,7 +90,9 @@ Este archivo es la lista maestra del proyecto. Solo se marca [x] cuando la tarea
 - [x] ZIP de código recibido y su integridad comprobada.
 - [x] Comprobación estática de sintaxis TS/TSX y controles de seguridad del código: scripts locales superados.
 - [x] Comprobación estructural léxica de las 22 migraciones: superada (no equivale a ejecutarlas en PostgreSQL).
-- [ ] ESLint, TypeScript completo, build y pruebas reales: pendientes; no se pudieron ejecutar porque las dependencias no estaban disponibles en caché.
+- [ ] ESLint y build: pendientes; las dependencias no están instaladas.
+- [ ] Instalación de dependencias: intento con npm agotó el tiempo de espera; no se generó package-lock.json.
+- [ ] TypeScript completo: no pudo validarse; el compilador global reportó dependencias y tipos ausentes (Next, React, Supabase y tipos de Node), por lo que los errores derivados no se pueden separar todavía de los errores reales del proyecto.
 - [ ] Proyecto Supabase de la aplicación: actualmente sin tablas ni migraciones aplicadas; no se modificó.
 
 ## Criterio de finalización
