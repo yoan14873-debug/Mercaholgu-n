@@ -30,3 +30,7 @@ npm run dev
 - Las migraciones deben probarse primero en un entorno de desarrollo.
 - No se han contratado proveedores externos ni activado pagos reales.
 - No habilitar pedidos reales hasta completar pruebas de seguridad, permisos y compilación.
+
+## Estado técnico verificado
+
+Consulta el [estado actual de GitHub y Supabase](./ESTADO_GITHUB_ACTUAL.md) y el [plan maestro de tareas](./PLAN_DE_TRABAJO.md). El código fuente completo aún no se ha importado; no uses este repositorio como versión lista para producción.
