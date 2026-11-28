@@ -1,6 +1,6 @@
 # MERCAHOLGUÍN — PANEL DE TAREAS PENDIENTES
 
-Última actualización: 2026-11-27
+Última actualización: 2026-11-28
 
 **Leyenda:** [ ] Pendiente · [~] En proceso · [x] Completado y verificado · [!] Requiere autorización/servicio externo.
 
@@ -91,7 +91,9 @@ Este archivo es la lista maestra del proyecto. Solo se marca [x] cuando la tarea
 - [x] Comprobación estática de sintaxis TS/TSX y controles de seguridad del código: scripts locales superados.
 - [x] Comprobación estructural léxica de las 22 migraciones: superada (no equivale a ejecutarlas en PostgreSQL).
 - [x] Se creó en GitHub una base de proyecto y el archivo app/layout.tsx.
-- [x] Se preparó un flujo de importación de la fuente; todavía no se ejecutó porque falta transferir el ZIP al repositorio.
+- [x] Se preparó y verificó el flujo de importación de la fuente; todavía no se ejecutó porque falta transferir el ZIP al repositorio.
+- [x] Conexión GitHub comprobada con permisos efectivos de lectura y escritura en el repositorio de trabajo; se verificó la lectura de archivos y se registró el estado remoto en ESTADO_GITHUB_ACTUAL.md.
+- [x] Proyecto Supabase comprobado en estado ACTIVE_HEALTHY; sin tablas ni migraciones, y sin cambios aplicados.
 - [ ] Transferencia del resto de la fuente: pendiente.
 - [ ] ESLint y build: pendientes; las dependencias no están instaladas.
 - [ ] Instalación de dependencias: intentos npm offline y online no completados; el intento online agotó el tiempo de espera. No se generó package-lock.json.
