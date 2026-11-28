@@ -52,6 +52,8 @@ Esto es una inspección del texto SQL, no una ejecución ni una prueba de permis
 El changelog oficial de Supabase registra que, desde el 30 de octubre de 2026, las tablas nuevas ya no reciben automáticamente exposición a las Data/GraphQL APIs. Por eso no basta con crear tablas y activar RLS: la aplicación necesita los `GRANT` mínimos que correspondan, además de políticas RLS.
 
 La migración `001_core_schema.sql` ya contiene varios `GRANT` explícitos para las tablas principales y RPC. Aun así, cuando se integre la fuente hay que revisar objeto por objeto que cada tabla, secuencia y función tenga exactamente los privilegios requeridos, sin abrir acceso anónimo innecesario. La documentación oficial explica la diferencia entre privilegios SQL y RLS:
+
+También se inspeccionaron los privilegios predeterminados de PostgreSQL mediante `pg_default_acl` y `aclexplode`. Para objetos creados por el rol `postgres`, el proyecto no muestra privilegios CRUD predeterminados para `anon` ni `authenticated`; sí aparecen privilegios auxiliares de tabla (TRUNCATE/REFERENCES/TRIGGER/MAINTAIN), que deben revisarse al validar el conjunto efectivo de permisos. Hay ACL predeterminadas diferentes para objetos cuyo creador es `supabase_admin`, por lo que no se debe asumir que todos los objetos reciben los mismos permisos: después de ejecutar las migraciones en pruebas hay que comprobar los GRANT efectivos de cada objeto y que la ejecución se haga con el rol previsto.
 - https://supabase.com/docs/guides/api/securing-your-api
 - https://supabase.com/docs/guides/database/secure-data
 - https://supabase.com/changelog/45329-breaking-change-tables-not-exposed-to-data-and-graphql-api-automatically
