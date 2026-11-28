@@ -37,3 +37,4 @@ Consulta el [estado actual de GitHub y Supabase](./ESTADO_GITHUB_ACTUAL.md) y el
 - [Auditoría funcional de la fuente](./REVISION_FUNCIONAL_FUENTE.md): funciones presentes, límites confirmados y validaciones pendientes.
 - [Decisión de alojamiento](./DECISION_ALOJAMIENTO.md): Netlify Free para el piloto y condiciones de Supabase Free, sin activar servicios ni cargos.
 - [Guía de configuración de entorno](./CONFIGURACION_ENTORNO.md): variables seguras de Netlify y URLs de autenticación de Supabase.
+- [Puertas de seguridad antes del lanzamiento](./GO_NO_GO_PRELANZAMIENTO.md): criterios obligatorios para no abrir pedidos antes de validar código, base de datos y permisos.
