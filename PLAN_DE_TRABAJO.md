@@ -80,7 +80,7 @@ Este archivo es la lista maestra del proyecto. Solo se marca [x] cuando la tarea
 
 ## 7. Puesta en marcha
 - [x] Elegir alojamiento inicial sin gasto: Netlify Free para frontend y Supabase Free solo para desarrollo/piloto, con límites y riesgos documentados en DECISION_ALOJAMIENTO.md. No se ha desplegado ni activado ningún servicio.
-- [ ] Configurar las variables de entorno.
+- [~] Guía de variables y URLs de Auth preparada en CONFIGURACION_ENTORNO.md; la configuración real requiere crear el sitio Netlify y disponer de los valores públicos del proyecto Supabase.
 - [ ] Conectar la base de datos.
 - [ ] Preparar el dominio, si procede.
 - [ ] Comprobar la versión pública desde Android.
