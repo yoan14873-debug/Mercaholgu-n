@@ -39,3 +39,5 @@ Consulta el [estado actual de GitHub y Supabase](./ESTADO_GITHUB_ACTUAL.md) y el
 - [Guía de configuración de entorno](./CONFIGURACION_ENTORNO.md): variables seguras de Netlify y URLs de autenticación de Supabase.
 - [Puertas de seguridad antes del lanzamiento](./GO_NO_GO_PRELANZAMIENTO.md): criterios obligatorios para no abrir pedidos antes de validar código, base de datos y permisos.
 - [Estado y auditoría inicial de Supabase](./SUPABASE_ESTADO_Y_AUDITORIA.md): inventario real, advisors, cuaderno de consultas y puntos a revisar antes de migrar.
+- [Auditoría general y continuación](./AUDITORIA_GENERAL_CONTINUACION_2026-11-28.md): resultados comprobados, límites técnicos y requisitos pendientes antes del lanzamiento.
+- [Consultas de auditoría SQL posterior a migraciones](./supabase/POST_MIGRATION_SECURITY_AUDIT.sql): comprobaciones de solo lectura para RLS, permisos, funciones y Storage en un entorno aislado.
