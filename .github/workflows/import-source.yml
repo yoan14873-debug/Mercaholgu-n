@@ -44,7 +44,9 @@ jobs:
           # Do not allow the imported archive to replace this safety gate.
           rsync -a --exclude='.git/' --exclude='imports/' --exclude='.github/workflows/import-source.yml' "$source_dir/" ./
           rm -f "$archive"
-          rmdir imports
+          # Other files may intentionally remain in imports/; their presence
+          # must not make an otherwise successful import fail.
+          rmdir imports 2>/dev/null || true
       - name: Commit imported source
         shell: bash
         run: |
