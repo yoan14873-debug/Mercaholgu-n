@@ -14,6 +14,7 @@ Este archivo es la lista maestra del proyecto. Solo se marca [x] cuando la tarea
 - [ ] Corregir errores de ESLint.
 - [ ] Corregir errores de TypeScript.
 - [ ] Ejecutar y superar la compilación de producción.
+- [~] Mejoras de accesibilidad móvil incorporadas a la fuente ZIP revisada (menú ARIA, foco visible, salto al contenido, movimiento reducido y modales adaptados); falta importar el código y probarlo en Android real.
 - [ ] Comprobar el funcionamiento desde Android.
 
 ## 2. Base de datos y seguridad
@@ -96,6 +97,7 @@ Este archivo es la lista maestra del proyecto. Solo se marca [x] cuando la tarea
 - [x] Proyecto Supabase comprobado en estado ACTIVE_HEALTHY; sin tablas ni migraciones, y sin cambios aplicados.
 - [ ] Transferencia del resto de la fuente: pendiente; se verificó que el ZIP contiene app/page.tsx, app/globals.css, lib/supabase/client.ts y las 22 migraciones, pero todavía no están en el árbol remoto.
 - [x] Auditoría funcional de la fuente local documentada en REVISION_FUNCIONAL_FUENTE.md; distingue funciones presentes de limitaciones y pruebas pendientes.
+- [x] ZIP revisado actualizado y verificado íntegro; incluye mejoras de accesibilidad móvil y comprobaciones estáticas nuevas. SHA-256: `b92aa8538e5699fe265228166c6ba7287df362dfdf2be652d59d84c1f170d722`.
 - [ ] ESLint y build: pendientes; las dependencias no están instaladas.
 - [ ] Instalación de dependencias: intentos npm offline y online no completados; el intento online agotó el tiempo de espera. No se generó package-lock.json.
 - [ ] TypeScript completo: no pudo validarse; el compilador global reportó dependencias y tipos ausentes (Next, React, Supabase y tipos de Node), por lo que los errores derivados no se pueden separar todavía de los errores reales del proyecto.
