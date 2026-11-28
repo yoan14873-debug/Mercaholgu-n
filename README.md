@@ -1,0 +1,30 @@
+# Mercaholguín
+
+Marketplace local para Holguín, Cuba. Aplicación mobile-first construida con Next.js, React y TypeScript.
+
+## Estado del proyecto
+
+Este repositorio es el espacio de trabajo autorizado para preparar y validar Mercaholguín. El código fuente y las 22 migraciones SQL están en proceso de incorporación. No está listo para operar con clientes reales.
+
+## Requisitos
+
+- Node.js 22 o superior
+- npm
+- Proyecto Supabase para pruebas de desarrollo
+
+## Desarrollo local
+
+```bash
+npm install
+npm run dev
+```
+
+## Seguridad y límites
+
+- No subir archivos `.env.local`, claves privadas ni secretos.
+- No exponer la clave `service_role` en el navegador.
+- Las migraciones deben probarse primero en un entorno de desarrollo.
+- No se han contratado proveedores externos ni activado pagos reales.
+- No habilitar pedidos reales hasta completar pruebas de seguridad, permisos y compilación.
+
+Consulta la documentación del proyecto y el informe de revisión para conocer las funciones integradas y los pendientes.
