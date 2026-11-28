@@ -34,3 +34,8 @@ Fecha: 28 de noviembre de 2026. Esta nota separa lo comprobado de lo pendiente; 
 ## Decisión operativa
 
 No aplicar las 22 migraciones al proyecto Supabase principal todavía. No configurar pagos, suscripciones, cobros, SMS de pago ni despliegues de pago sin autorización expresa. La siguiente etapa segura es integrar la fuente completa en GitHub, obtener una instalación reproducible y disponer de una base aislada para ejecutar las migraciones y pruebas de permisos.
+
+
+## Revisión adicional de privacidad de sesiones
+
+En la copia local integrada se detectó y corrigió un riesgo de exposición visual en dispositivos compartidos: al cambiar de cuenta, se vacían en memoria pedidos, códigos de entrega, información de tienda y paneles administrativos de la sesión anterior antes de cargar la nueva. Se añadió una comprobación estática para proteger esta limpieza. Esta corrección está en el ZIP de fuente actualizado; todavía no está integrada en el árbol de código de GitHub porque la transferencia binaria del ZIP no está disponible mediante la conexión actual.
