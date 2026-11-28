@@ -87,14 +87,15 @@ Este archivo es la lista maestra del proyecto. Solo se marca [x] cuando la tarea
 - [ ] Preparar el marketplace para recibir usuarios y vendedores.
 
 ## Registro de comprobaciones ya realizadas
-- [x] ZIP de código recibido y su integridad comprobada.
+- [x] ZIP de código recibido, SHA-256 comprobado, estructura raíz validada, 22 migraciones detectadas y comprobación de rutas inseguras superada.
 - [x] Comprobación estática de sintaxis TS/TSX y controles de seguridad del código: scripts locales superados.
 - [x] Comprobación estructural léxica de las 22 migraciones: superada (no equivale a ejecutarlas en PostgreSQL).
 - [x] Se creó en GitHub una base de proyecto y el archivo app/layout.tsx.
-- [x] Se preparó y verificó el flujo de importación de la fuente; todavía no se ejecutó porque falta transferir el ZIP al repositorio.
+- [x] Se preparó, reforzó y verificó localmente el flujo de importación: valida rutas del ZIP, archivos esenciales y las 22 migraciones antes de extraer; protege el propio flujo de importación frente a reemplazo accidental. La ejecución remota sigue pendiente de recibir el ZIP en GitHub.
 - [x] Conexión GitHub comprobada con permisos efectivos de lectura y escritura en el repositorio de trabajo; se verificó la lectura de archivos y se registró el estado remoto en ESTADO_GITHUB_ACTUAL.md.
 - [x] Proyecto Supabase comprobado en estado ACTIVE_HEALTHY; sin tablas ni migraciones, y sin cambios aplicados.
-- [ ] Transferencia del resto de la fuente: pendiente.
+- [ ] Transferencia del resto de la fuente: pendiente; se verificó que el ZIP contiene app/page.tsx, app/globals.css, lib/supabase/client.ts y las 22 migraciones, pero todavía no están en el árbol remoto.
+- [x] Auditoría funcional de la fuente local documentada en REVISION_FUNCIONAL_FUENTE.md; distingue funciones presentes de limitaciones y pruebas pendientes.
 - [ ] ESLint y build: pendientes; las dependencias no están instaladas.
 - [ ] Instalación de dependencias: intentos npm offline y online no completados; el intento online agotó el tiempo de espera. No se generó package-lock.json.
 - [ ] TypeScript completo: no pudo validarse; el compilador global reportó dependencias y tipos ausentes (Next, React, Supabase y tipos de Node), por lo que los errores derivados no se pueden separar todavía de los errores reales del proyecto.
