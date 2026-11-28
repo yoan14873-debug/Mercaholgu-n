@@ -42,7 +42,7 @@ jobs:
             exit 1
           fi
           # Do not allow the imported archive to replace this safety gate.
-          rsync -a --exclude='.git/' --exclude='imports/' "$source_dir/" ./
+          rsync -a --exclude='.git/' --exclude='imports/' --exclude='.github/workflows/import-source.yml' "$source_dir/" ./
           rm -f "$archive"
           rmdir imports
       - name: Commit imported source
