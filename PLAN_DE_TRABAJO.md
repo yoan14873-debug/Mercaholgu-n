@@ -1,0 +1,97 @@
+# MERCAHOLGUÍN — PANEL DE TAREAS PENDIENTES
+
+Última actualización: 2026-11-27
+
+**Leyenda:** [ ] Pendiente · [~] En proceso · [x] Completado y verificado · [!] Requiere autorización/servicio externo.
+
+Este archivo es la lista maestra del proyecto. Solo se marca [x] cuando la tarea se haya ejecutado y comprobado. No se consideran terminadas las tareas por estar solo diseñadas o documentadas.
+
+## 1. Código y estructura del proyecto
+- [ ] Transferir todo el código fuente al repositorio de GitHub.
+- [ ] Incorporar todas las migraciones y archivos necesarios.
+- [ ] Instalar las dependencias.
+- [ ] Generar y comprobar package-lock.json.
+- [ ] Corregir errores de ESLint.
+- [ ] Corregir errores de TypeScript.
+- [ ] Ejecutar y superar la compilación de producción.
+- [ ] Comprobar el funcionamiento desde Android.
+
+## 2. Base de datos y seguridad
+- [ ] Preparar y comprobar las 22 migraciones SQL en PostgreSQL/Supabase de prueba.
+- [ ] Crear y verificar las tablas y relaciones.
+- [ ] Configurar perfiles y roles: cliente, vendedor y administrador.
+- [ ] Permitir cambiar de cliente a vendedor con la misma cuenta.
+- [ ] Verificar las políticas RLS mediante pruebas con usuarios separados.
+- [ ] Configurar y probar almacenamiento seguro de imágenes.
+- [ ] Aislar pedidos y datos de cada vendedor.
+- [ ] Comprobar recuperación de contraseñas.
+- [ ] Comprobar sesiones y cierre de sesión.
+- [ ] Implementar suspensión de cuentas y revocación de sesiones.
+- [ ] Probar permisos de clientes, vendedores y administrador.
+
+## 3. Funciones del marketplace
+- [ ] Registro e inicio de sesión.
+- [ ] Creación y administración de tiendas.
+- [ ] Publicación, edición, ocultación y eliminación de productos.
+- [ ] Clasificación automática por categorías.
+- [ ] Carrito con productos de varias tiendas.
+- [ ] Confirmación y separación de pedidos por tienda.
+- [ ] Métodos de pago configurables por vendedor.
+- [ ] Verificación manual de transferencias.
+- [ ] Panel del vendedor y estadísticas.
+- [ ] Panel administrativo privado.
+- [ ] Moderación de tiendas, vendedores y productos.
+- [ ] Productos destacados y anuncios.
+- [ ] Asistente de ayuda de Mercaholguín conectado a funciones reales.
+
+## 4. Mercaholguín a domicilio
+- [ ] Solicitar productos que no estén publicados.
+- [ ] Permitir adjuntar fotos o capturas de referencia.
+- [ ] Recibir las solicitudes en el panel administrativo.
+- [ ] Registrar búsqueda y confirmación del producto.
+- [ ] Separar el costo del producto, la gestión y la entrega.
+- [ ] Organizar recogida y entrega.
+- [ ] Implementar y probar código de entrega de un solo uso.
+- [ ] Comprobar la verificación del teléfono.
+
+## 5. Funciones económicas y servicios adicionales
+- [ ] Revisar soporte completo para CUP y USD.
+- [ ] Implementar anticipos parciales si se necesitan.
+- [ ] Resolver expiración automática de reservas de inventario.
+- [ ] Preparar notificaciones externas.
+- [ ] Evaluar verificación automática por SMS o WhatsApp.
+- [ ] Incorporar estadísticas reales de visitas.
+- [ ] Preparar solicitudes y aprobación de anuncios pagados.
+
+**Límites de autorización:** no activar suscripciones, alquileres, comisiones, pagos reales ni servicios de pago sin autorización expresa. No contratar proveedores ni generar gastos sin autorización.
+
+## 6. Pruebas generales
+- [ ] Probar una cuenta de comprador.
+- [ ] Probar dos vendedores independientes.
+- [ ] Probar la cuenta administradora.
+- [ ] Comprobar que un vendedor no pueda ver pedidos ajenos.
+- [ ] Probar compras de varias tiendas.
+- [ ] Probar transferencias y confirmaciones manuales.
+- [ ] Probar solicitudes a domicilio.
+- [ ] Probar códigos de entrega.
+- [ ] Probar errores, permisos y sesiones.
+- [ ] Corregir los problemas encontrados.
+
+## 7. Puesta en marcha
+- [ ] Elegir alojamiento gratuito o de bajo costo.
+- [ ] Configurar las variables de entorno.
+- [ ] Conectar la base de datos.
+- [ ] Preparar el dominio, si procede.
+- [ ] Comprobar la versión pública desde Android.
+- [ ] Realizar una prueba piloto en Holguín.
+- [ ] Preparar el marketplace para recibir usuarios y vendedores.
+
+## Registro de comprobaciones ya realizadas
+- [x] ZIP de código recibido y su integridad comprobada.
+- [x] Comprobación estática de sintaxis TS/TSX y controles de seguridad del código: scripts locales superados.
+- [x] Comprobación estructural léxica de las 22 migraciones: superada (no equivale a ejecutarlas en PostgreSQL).
+- [ ] ESLint, TypeScript completo, build y pruebas reales: pendientes; no se pudieron ejecutar porque las dependencias no estaban disponibles en caché.
+- [ ] Proyecto Supabase de la aplicación: actualmente sin tablas ni migraciones aplicadas; no se modificó.
+
+## Criterio de finalización
+Mercaholguín no se considera terminado hasta que las funciones esenciales estén implementadas, la seguridad probada, la aplicación compile y las compras y solicitudes a domicilio funcionen correctamente.
