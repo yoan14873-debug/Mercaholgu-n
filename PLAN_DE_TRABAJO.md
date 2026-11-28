@@ -100,6 +100,7 @@ Este archivo es la lista maestra del proyecto. Solo se marca [x] cuando la tarea
 - [x] Advisors de seguridad, rendimiento y salud consultados; sin hallazgos, con la salvedad de que el esquema de la aplicación aún no existe.
 - [x] Cuaderno de auditoría de solo lectura creado y ejecutado en Supabase; las cinco consultas terminaron correctamente: https://supabase.com/dashboard/project/vzqddfzwogggbcrqcbra/explorer/notebook/c8198620-9687-46cf-a40b-81c2616c911b.
 - [x] Auditoría inicial documentada en SUPABASE_ESTADO_Y_AUDITORIA.md, incluyendo el cambio de Data API y la necesidad de verificar GRANT explícitos junto con RLS.
+- [x] Privilegios predeterminados de PostgreSQL consultados en modo lectura y documentados; queda pendiente validar los permisos efectivos después de aplicar migraciones en un entorno aislado.
 - [ ] Transferencia del resto de la fuente: pendiente; se verificó que el ZIP contiene app/page.tsx, app/globals.css, lib/supabase/client.ts y las 22 migraciones, pero todavía no están en el árbol remoto.
 - [x] Auditoría funcional de la fuente local documentada en REVISION_FUNCIONAL_FUENTE.md; distingue funciones presentes de limitaciones y pruebas pendientes.
 - [x] ZIP revisado actualizado y verificado íntegro; incluye mejoras de accesibilidad móvil y comprobaciones estáticas nuevas. SHA-256: `b92aa8538e5699fe265228166c6ba7287df362dfdf2be652d59d84c1f170d722`.
