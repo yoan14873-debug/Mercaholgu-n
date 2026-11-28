@@ -41,3 +41,4 @@ Consulta el [estado actual de GitHub y Supabase](./ESTADO_GITHUB_ACTUAL.md) y el
 - [Estado y auditoría inicial de Supabase](./SUPABASE_ESTADO_Y_AUDITORIA.md): inventario real, advisors, cuaderno de consultas y puntos a revisar antes de migrar.
 - [Auditoría general y continuación](./AUDITORIA_GENERAL_CONTINUACION_2026-11-28.md): resultados comprobados, límites técnicos y requisitos pendientes antes del lanzamiento.
 - [Consultas de auditoría SQL posterior a migraciones](./supabase/POST_MIGRATION_SECURITY_AUDIT.sql): comprobaciones de solo lectura para RLS, permisos, funciones y Storage en un entorno aislado.
+- [Endurecimiento de privacidad de sesión](./PRIVACIDAD_SESION_CAMBIO_CUENTA_2026-11-28.md): limpieza de datos privados al cambiar o cerrar sesión y límites de la verificación.
