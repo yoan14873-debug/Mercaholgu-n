@@ -39,6 +39,13 @@ Esta revisión inspecciona el código fuente local, las 22 migraciones SQL y los
 9. La suspensión de tiendas y bloqueo de escritura existen; la suspensión integral de cuentas Auth y revocación de sesiones no está implementada.
 10. No se han activado alquileres, comisiones, suscripciones ni pagos reales; deben permanecer desactivados sin autorización expresa.
 
+## Actualización de accesibilidad móvil (ZIP revisado del 28-11-2026)
+
+Se añadieron enlace para saltar al catálogo, atributos ARIA al menú móvil, foco visible, soporte para movimiento reducido y ajustes de modales/toasts en pantallas pequeñas. El script de comprobación estática ahora comprueba estos requisitos. Las modificaciones están en el ZIP local revisado, todavía no en el árbol remoto.
+
+Nuevo ZIP revisado: `Mercaholguin-fuente-revisada-28-11-2026.zip`  
+SHA-256: `b92aa8538e5699fe265228166c6ba7287df362dfdf2be652d59d84c1f170d722`
+
 ## Validaciones realizadas
 
 - ZIP íntegro; SHA-256 coincide con el artefacto registrado.
