@@ -34,3 +34,4 @@ npm run dev
 ## Estado técnico verificado
 
 Consulta el [estado actual de GitHub y Supabase](./ESTADO_GITHUB_ACTUAL.md) y el [plan maestro de tareas](./PLAN_DE_TRABAJO.md). El código fuente completo aún no se ha importado; no uses este repositorio como versión lista para producción.
+- [Auditoría funcional de la fuente](./REVISION_FUNCIONAL_FUENTE.md): funciones presentes, límites confirmados y validaciones pendientes.
