@@ -1,0 +1,39 @@
+name: Import validated Mercaholguin source
+on:
+  push:
+    paths:
+      - "imports/mercaholguin-source.zip"
+permissions:
+  contents: write
+jobs:
+  import-source:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Extract project source
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mercaholguin-source
+          unzip -q imports/mercaholguin-source.zip -d /tmp/mercaholguin-source
+          rsync -a --exclude='.git/' /tmp/mercaholguin-source/ ./
+          rm -f imports/mercaholguin-source.zip
+          rmdir imports
+      - name: Commit imported source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No source changes to commit."
+            exit 0
+          fi
+          git commit -m "build: import validated Mercaholguin source"
+          git push origin HEAD:main
