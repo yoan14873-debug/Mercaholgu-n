@@ -7,7 +7,7 @@
 Este archivo es la lista maestra del proyecto. Solo se marca [x] cuando la tarea se haya ejecutado y comprobado. No se consideran terminadas las tareas por estar solo diseñadas o documentadas.
 
 ## 1. Código y estructura del proyecto
-- [ ] Transferir todo el código fuente al repositorio de GitHub.
+- [~] Transferir el código fuente al repositorio: estructura Git preparada y app/layout.tsx transferido; faltan la página principal, estilos, librerías, scripts y demás archivos.
 - [ ] Incorporar todas las migraciones y archivos necesarios.
 - [ ] Instalar las dependencias.
 - [ ] Generar y comprobar package-lock.json.
@@ -90,8 +90,11 @@ Este archivo es la lista maestra del proyecto. Solo se marca [x] cuando la tarea
 - [x] ZIP de código recibido y su integridad comprobada.
 - [x] Comprobación estática de sintaxis TS/TSX y controles de seguridad del código: scripts locales superados.
 - [x] Comprobación estructural léxica de las 22 migraciones: superada (no equivale a ejecutarlas en PostgreSQL).
+- [x] Se creó en GitHub una base de proyecto y el archivo app/layout.tsx.
+- [x] Se preparó un flujo de importación de la fuente; todavía no se ejecutó porque falta transferir el ZIP al repositorio.
+- [ ] Transferencia del resto de la fuente: pendiente.
 - [ ] ESLint y build: pendientes; las dependencias no están instaladas.
-- [ ] Instalación de dependencias: intento con npm agotó el tiempo de espera; no se generó package-lock.json.
+- [ ] Instalación de dependencias: intentos npm offline y online no completados; el intento online agotó el tiempo de espera. No se generó package-lock.json.
 - [ ] TypeScript completo: no pudo validarse; el compilador global reportó dependencias y tipos ausentes (Next, React, Supabase y tipos de Node), por lo que los errores derivados no se pueden separar todavía de los errores reales del proyecto.
 - [ ] Proyecto Supabase de la aplicación: actualmente sin tablas ni migraciones aplicadas; no se modificó.
 
